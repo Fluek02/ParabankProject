@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="2" total="5" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-07T06:49:49Z" name="Suite" finished-at="2026-01-07T06:50:10Z" duration-ms="20275">
+    <groups>
+    </groups>
+    <test started-at="2026-01-07T06:49:49Z" name="Test" finished-at="2026-01-07T06:50:10Z" duration-ms="20275">
+      <class name="webdriver.LoginTest">
+        <test-method is-config="true" signature="method3()[pri:0, instance:webdriver.LoginTest@51e5fc98]" started-at="2026-01-07T06:49:49Z" name="method3" finished-at="2026-01-07T06:49:49Z" duration-ms="6" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- method3 -->
+        <test-method is-config="true" signature="SetUp()[pri:0, instance:webdriver.LoginTest@51e5fc98]" started-at="2026-01-07T06:49:49Z" name="SetUp" finished-at="2026-01-07T06:49:54Z" duration-ms="4515" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SetUp -->
+        <test-method signature="LoginFailureTest()[pri:0, instance:webdriver.LoginTest@51e5fc98]" started-at="2026-01-07T06:49:54Z" name="LoginFailureTest" finished-at="2026-01-07T06:49:56Z" duration-ms="2573" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginFailureTest -->
+        <test-method is-config="true" signature="TearDown()[pri:0, instance:webdriver.LoginTest@51e5fc98]" started-at="2026-01-07T06:49:56Z" name="TearDown" finished-at="2026-01-07T06:49:57Z" duration-ms="306" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TearDown -->
+        <test-method is-config="true" signature="SetUp()[pri:0, instance:webdriver.LoginTest@51e5fc98]" started-at="2026-01-07T06:49:57Z" name="SetUp" finished-at="2026-01-07T06:50:01Z" duration-ms="3868" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SetUp -->
+        <test-method signature="LoginSuccessTest()[pri:0, instance:webdriver.LoginTest@51e5fc98]" started-at="2026-01-07T06:50:01Z" name="LoginSuccessTest" finished-at="2026-01-07T06:50:01Z" duration-ms="669" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginSuccessTest -->
+        <test-method is-config="true" signature="TearDown()[pri:0, instance:webdriver.LoginTest@51e5fc98]" started-at="2026-01-07T06:50:01Z" name="TearDown" finished-at="2026-01-07T06:50:02Z" duration-ms="250" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TearDown -->
+        <test-method is-config="true" signature="method4()[pri:0, instance:webdriver.LoginTest@51e5fc98]" started-at="2026-01-07T06:50:10Z" name="method4" finished-at="2026-01-07T06:50:10Z" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- method4 -->
+      </class> <!-- webdriver.LoginTest -->
+      <class name="webdriver.SignupSuccess">
+        <test-method is-config="true" signature="SetUp()[pri:0, instance:webdriver.SignupSuccess@7c469c48]" started-at="2026-01-07T06:50:02Z" name="SetUp" finished-at="2026-01-07T06:50:06Z" duration-ms="4003" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SetUp -->
+        <test-method signature="RegisterFunctionPass()[pri:0, instance:webdriver.SignupSuccess@7c469c48]" started-at="2026-01-07T06:50:06Z" name="RegisterFunctionPass" finished-at="2026-01-07T06:50:09Z" duration-ms="3776" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- RegisterFunctionPass -->
+        <test-method is-config="true" signature="TearDown()[pri:0, instance:webdriver.SignupSuccess@7c469c48]" started-at="2026-01-07T06:50:09Z" name="TearDown" finished-at="2026-01-07T06:50:10Z" duration-ms="292" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TearDown -->
+      </class> <!-- webdriver.SignupSuccess -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
